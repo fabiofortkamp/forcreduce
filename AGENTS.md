@@ -26,3 +26,17 @@ dependency files.
 - `tox -e mypy`: type checks
 - `tox -e deps`: regenerate the pinned `requirements/*.txt` after editing
   `pyproject.toml` or `requirements/*.in`
+
+## Agent skills
+
+### Issue tracker
+
+GitHub Issues on fabiofortkamp/forcreduce, via `gh`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels; `ready-for-human` marks domain code Fábio writes, `ready-for-agent` marks infrastructure. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` and `docs/adr/` at the root. See `docs/agents/domain.md`.
