@@ -4,8 +4,8 @@ ForcReduce is a personal project, so it does not take pull requests.
 Bug reports and questions are welcome as
 [issues](https://github.com/fabiofortkamp/forcreduce/issues/new).
 
-See the [developer documentation](https://fabiofortkamp.github.io/forcreduce/developer/index.html)
-for how the project is set up.
+The developer pages of the documentation explain how the project is set
+up.
 
 ## Code of conduct
 
