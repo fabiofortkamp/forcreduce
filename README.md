@@ -40,6 +40,10 @@ The data comes from the dataset
 [doi:10.11583/DTU.32346333](https://doi.org/10.11583/DTU.32346333)
 (Fortkamp, Insinga and Bjørk, Technical University of Denmark, 2026),
 licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The ten FORC families used here are committed in [`data/v29/`](data/v29/),
+whose README describes them; `python scripts/fetch_v29_data.py` downloads
+them again from the dataset with HTTP range requests and checks their
+checksums.
 
 ## Development
 

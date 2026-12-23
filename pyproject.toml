@@ -87,6 +87,9 @@ pydocstyle.convention = "numpy"
     "S101",  # asserts are fine in tests
     "B018",  # 'useless expressions' are ok because some tests just check for exceptions
 ]
+"scripts/*" = [
+    "T201",  # command-line scripts report by printing
+]
 "*.ipynb" = [
     "E501",  # longer lines are sometimes more readable
     "F403",  # *-imports used with domain types
