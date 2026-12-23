@@ -1,0 +1,14 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 602c7bb
+_src_path: gh:scipp/copier_template
+description: Reduce first-order reversal curve (FORC) data of magnetic nanoparticle
+    packings with Scipp and Sciline
+max_python: '3.13'
+min_python: '3.12'
+namespace_package: ''
+nightly_deps: scipp,sciline,cyclebane,plopp
+orgname: fabiofortkamp
+prettyname: ForcReduce
+projectname: forcreduce
+related_projects: Scipp,Sciline,Plopp
+year: 2026
