@@ -1,0 +1,1 @@
+developer/index.md:3: [redirected with Found] https://github.com/fabiofortkamp/forcreduce/issues/new to https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Ffabiofortkamp%2Fforcreduce%2Fissues%2Fnew

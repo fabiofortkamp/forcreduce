@@ -1,0 +1,15 @@
+{"filename": "about/index.md", "lineno": 18, "status": "ignored", "code": 0, "uri": "https://doi.org/10.11583/DTU.32346333", "info": ""}
+{"filename": "about/index.md", "lineno": 23, "status": "ignored", "code": 0, "uri": "https://doi.org/10.1016/j.jmmm.2026.174670", "info": ""}
+{"filename": "about/index.md", "lineno": 12, "status": "working", "code": 0, "uri": "https://creativecommons.org/licenses/by/4.0/", "info": ""}
+{"filename": "about/index.md", "lineno": 12, "status": "working", "code": 0, "uri": "https://opensource.org/license/BSD-3-Clause", "info": ""}
+{"filename": "developer/index.md", "lineno": 3, "status": "redirected", "code": 302, "uri": "https://github.com/fabiofortkamp/forcreduce/issues/new", "info": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Ffabiofortkamp%2Fforcreduce%2Fissues%2Fnew"}
+{"filename": "developer/dependency-management.md", "lineno": 3, "status": "working", "code": 0, "uri": "https://iscinumpy.dev/post/bound-version-constraints/", "info": ""}
+{"filename": "about/index.md", "lineno": 31, "status": "working", "code": 0, "uri": "https://github.com/fabiofortkamp/forcreduce", "info": ""}
+{"filename": "developer/dependency-management.md", "lineno": 7, "status": "working", "code": 0, "uri": "https://pip-compile-multi.readthedocs.io/en/latest/index.html", "info": ""}
+{"filename": "developer/getting-started.md", "lineno": 13, "status": "working", "code": 0, "uri": "https://pandoc.org/", "info": ""}
+{"filename": "about/index.md", "lineno": 5, "status": "working", "code": 0, "uri": "https://ess.eu/", "info": ""}
+{"filename": "about/index.md", "lineno": 5, "status": "working", "code": 0, "uri": "https://scipp.github.io", "info": ""}
+{"filename": "developer/getting-started.md", "lineno": 25, "status": "working", "code": 0, "uri": "https://pre-commit.com/", "info": ""}
+{"filename": "developer/dependency-management.md", "lineno": 7, "status": "working", "code": 0, "uri": "https://tox.wiki/en/latest/", "info": ""}
+{"filename": "developer/coding-conventions.md", "lineno": 9, "status": "working", "code": 0, "uri": "https://www.sphinx-doc.org/en/master/usage/extensions/example_numpy.html", "info": ""}
+{"filename": "developer/index.md", "lineno": 12, "status": "working", "code": 0, "uri": "https://github.com/fabiofortkamp/forcreduce/blob/main/CODE_OF_CONDUCT.md", "info": ""}
