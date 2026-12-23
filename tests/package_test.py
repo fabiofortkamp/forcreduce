@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: BSD-3-Clause
-# Copyright (c) 2026 Fabiofortkamp contributors (https://github.com/fabiofortkamp)
+# Copyright (c) 2026 Fábio P. Fortkamp
 
 """Tests of package integrity.
 

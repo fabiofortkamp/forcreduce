@@ -50,9 +50,11 @@ jobs:
 
   docs:
     needs: tests
+    permissions:
+      contents: write
     uses: ./.github/workflows/docs.yml
     with:
-      publish: false
+      publish: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
       linkcheck: ${{ github.ref == 'refs/heads/main' }}
       branch: ${{ github.head_ref == '' && github.ref_name || github.head_ref }}
     secrets: inherit

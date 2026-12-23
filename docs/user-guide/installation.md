@@ -1,16 +1,7 @@
 # Installation
 
-To install ForcReduce and all of its dependencies, use
+ForcReduce is not published on PyPI or conda-forge. Install it from GitHub:
 
-`````{tab-set}
-````{tab-item} pip
 ```sh
-pip install forcreduce
+pip install git+https://github.com/fabiofortkamp/forcreduce.git
 ```
-````
-````{tab-item} conda
-```sh
-conda install -c conda-forge forcreduce
-```
-````
-`````

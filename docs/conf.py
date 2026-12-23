@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: BSD-3-Clause
-# Copyright (c) 2026 Fabiofortkamp contributors (https://github.com/fabiofortkamp)
+# Copyright (c) 2026 Fábio P. Fortkamp
 
 import doctest
 import os
@@ -15,8 +15,8 @@ logger = logging.getLogger(__name__)
 
 # General information about the project.
 project = 'ForcReduce'
-copyright = '2026 Scipp contributors'
-author = 'Scipp contributors'
+copyright = '2026 Fábio P. Fortkamp'
+author = 'Fábio P. Fortkamp'
 
 html_show_sourcelink = True
 
@@ -82,7 +82,6 @@ typehints_defaults = 'comma'
 typehints_use_rtype = False
 
 
-
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']
 
@@ -142,32 +141,16 @@ html_theme_options = {
     "header_links_before_dropdown": 4,
     "pygment_light_style": "github-light-high-contrast",
     "pygment_dark_style": "github-dark-high-contrast",
-    "logo": {
-        "image_light": "_static/logo.svg",
-        "image_dark": "_static/logo-dark.svg",
-    },
     "external_links": [
-        {"name": "Plopp", "url": "https://fabiofortkamp.github.io/plopp"},
-        {"name": "Sciline", "url": "https://fabiofortkamp.github.io/sciline"},
-        {"name": "Scipp", "url": "https://fabiofortkamp.github.io"},
+        {"name": "Plopp", "url": "https://scipp.github.io/plopp"},
+        {"name": "Sciline", "url": "https://scipp.github.io/sciline"},
+        {"name": "Scipp", "url": "https://scipp.github.io"},
     ],
     "icon_links": [
         {
             "name": "GitHub",
             "url": "https://github.com/fabiofortkamp/forcreduce",
             "icon": "fa-brands fa-github",
-            "type": "fontawesome",
-        },
-        {
-            "name": "PyPI",
-            "url": "https://pypi.org/project/forcreduce/",
-            "icon": "fa-brands fa-python",
-            "type": "fontawesome",
-        },
-        {
-            "name": "Conda",
-            "url": "https://anaconda.org/conda-forge/forcreduce",
-            "icon": "fa-custom fa-anaconda",
             "type": "fontawesome",
         },
     ],
@@ -182,8 +165,6 @@ html_sidebars = {
 }
 
 html_title = "ForcReduce"
-html_logo = "_static/logo.svg"
-html_favicon = "_static/favicon.ico"
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
